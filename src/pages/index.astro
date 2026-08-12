@@ -1,3 +1,9 @@
+---
+import HeroSection from '../components/HeroSection.astro';
+import AboutSection from '../components/AboutSection.astro';
+import WhySection from '../components/WhySection.astro';
+import ProjectsSection from '../components/ProjectsSection.astro';
+---
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -14,7 +20,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23060607'/%3E%3Ctext x='50' y='68' font-size='58' font-family='monospace' font-weight='700' fill='%23ff2d3b' text-anchor='middle'%3E%3C/%3E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 
@@ -97,81 +103,11 @@
 
 <main class="wrap">
 
-  <section class="hero">
-    <div class="hero-text">
-      <div class="eyebrow" data-i18n="hero.eyebrow">DISPONIBLE PARA NUEVOS PROYECTOS</div>
-      <h1>Hernan <span class="accent-text">Mendoza</span></h1>
-      <p class="hero-role" data-i18n-html="hero.role">Desarrollador <span class="accent-text">Junior</span> · Frontend con React</p>
-      <p class="lead" data-i18n="hero.lead">Construyo interfaces web rápidas y bien cuidadas, y sigo aprendiendo cada día para convertirme en un mejor desarrollador full stack.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">Ver proyectos</a>
-        <a href="#cv" class="btn btn-outline" data-i18n="hero.btnCV">Descargar CV</a>
-      </div>
+  <HeroSection />
 
-      <div class="terminal">
-        <div class="terminal-bar">
-          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-          <span class="terminal-title">hernan@portfolio — zsh</span>
-        </div>
-        <div class="terminal-body" id="terminalBody"></div>
-      </div>
-    </div>
+  <AboutSection />
 
-    <div class="hero-photo-col">
-      <div class="photo-frame">
-        <div class="photo-glow"></div>
-        <img src="https://i.imgur.com/xZF91FM.jpeg" alt="Hernan Mendoza">
-        <div class="photo-badge"><span class="live-dot"></span> Montería, Córdoba, CO</div>
-      </div>
-    </div>
-
-    <div class="scroll-cue">
-      <span>SCROLL</span>
-      <span class="arrow">↓</span>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="section-head reveal">
-      <div class="section-tag" data-i18n="about.tag">01 · Sobre mí</div>
-      <h2 class="section-title" data-i18n="about.title">Quién soy</h2>
-    </div>
-    <div class="about-grid">
-      <div class="reveal">
-        <p data-i18n="about.p1">Soy desarrollador junior y llevo cerca de un año trabajando de forma profesional, construyendo interfaces con React y apoyando en el desarrollo de productos web reales. Me apasiona aprender rápido, escribir código claro y entender bien el problema antes de resolverlo.</p>
-        <p data-i18n="about.p2">Trabajo principalmente con JavaScript/TypeScript y React en frontend, con nociones de Node.js y Python en backend. Fuera del trabajo, sigo practicando con proyectos personales y aprendiendo buenas prácticas de arquitectura y testing.</p>
-      </div>
-      <div class="stat-list reveal">
-        <div class="stat"><b data-target="1" data-suffix="+">0</b><span data-i18n="about.stat1">Año de experiencia</span></div>
-        <div class="stat"><b data-target="6" data-suffix="+">0</b><span data-i18n="about.stat2">Proyectos personales</span></div>
-        <div class="stat"><b data-target="2" data-suffix="">0</b><span data-i18n="about.stat3">Tecnologías principales que domino</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="why">
-    <div class="section-head reveal">
-      <div class="section-tag" data-i18n="why.tag">02 · Valor</div>
-      <h2 class="section-title" data-i18n="why.title">Por qué trabajar conmigo</h2>
-    </div>
-    <div class="value-grid">
-      <div class="value-card reveal">
-        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-        <h3 data-i18n="why.c1.title">Aprendo rápido</h3>
-        <p data-i18n="why.c1.desc">Me adapto rápido a nuevos stacks y contextos de equipo, y no dejo un problema sin entender antes de resolverlo.</p>
-      </div>
-      <div class="value-card reveal">
-        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
-        <h3 data-i18n="why.c2.title">Código cuidado</h3>
-        <p data-i18n="why.c2.desc">Escribo componentes claros y mantenibles, pensando en quien va a leer ese código después que yo.</p>
-      </div>
-      <div class="value-card reveal">
-        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
-        <h3 data-i18n="why.c3.title">Buena comunicación</h3>
-        <p data-i18n="why.c3.desc">Pregunto cuando algo no está claro, documento mis avances y me gusta trabajar cerca del equipo de diseño y producto.</p>
-      </div>
-    </div>
-  </section>
+  <WhySection />
 
   <section id="skills">
     <div class="section-head reveal">
@@ -232,44 +168,7 @@
     </div>
   </section>
 
-  <section id="projects">
-    <div class="section-head reveal">
-      <div class="section-tag" data-i18n="projects.tag">04 · Trabajo</div>
-      <h2 class="section-title" data-i18n="projects.title">Proyectos destacados</h2>
-    </div>
-    <div class="project-grid" id="projectGrid" data-fallback="static">
-      <div class="project-card reveal">
-        <div class="project-icon">TF</div>
-        <span class="project-num">01</span>
-        <h3>TaskFlow</h3>
-        <p data-i18n="projects.p1.desc">Gestor de tareas colaborativo en tiempo real para equipos pequeños, con tableros tipo Kanban y notificaciones en vivo.</p>
-        <div class="tag-row">
-          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span>
-        </div>
-        <a href="#" class="project-link">github.com/hernanmendoza-dev/taskflow →</a>
-      </div>
-      <div class="project-card reveal">
-        <div class="project-icon">DM</div>
-        <span class="project-num">02</span>
-        <h3>DevMetrics</h3>
-        <p data-i18n="projects.p2.desc">Dashboard que analiza la actividad de repositorios de GitHub y genera métricas de productividad para equipos de desarrollo.</p>
-        <div class="tag-row">
-          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Chart.js</span>
-        </div>
-        <a href="#" class="project-link">github.com/hernanmendoza-dev/devmetrics →</a>
-      </div>
-      <div class="project-card reveal">
-        <div class="project-icon">SL</div>
-        <span class="project-num">03</span>
-        <h3>ShopLite</h3>
-        <p data-i18n="projects.p3.desc">Tienda e-commerce headless con checkout integrado, pensada para cargar rápido incluso con catálogos grandes.</p>
-        <div class="tag-row">
-          <span class="tag">Next.js</span><span class="tag">Stripe</span><span class="tag">Redis</span>
-        </div>
-        <a href="#" class="project-link">github.com/hernanmendoza-dev/shoplite →</a>
-      </div>
-    </div>
-  </section>
+  <ProjectsSection />
 
   <section id="process">
     <div class="section-head reveal">
@@ -327,7 +226,7 @@
     </div>
     <div class="cv-download reveal" id="cv">
       <a href="#" class="btn btn-primary" data-i18n="exp.cvBtn">↓ Descargar CV en PDF</a>
-      <span style="color:var(--muted); font-family:var(--font-mono); font-size:.85rem;">hernan.mendoza.dev@email.com</span>
+      <span style="color:var(--muted); font-family:var(--font-mono); font-size:.85rem;">andromixm@gmail.com</span>
     </div>
   </section>
 
@@ -371,20 +270,20 @@
         <b>GitHub</b>
         <span>@ImNacho</span>
       </a>
-      <a href="https://linkedin.com/in/hernanmendoza-dev" class="social-card">
+      <a href="https://www.linkedin.com/in/hernan-jos%C3%A9-mendoza-ib%C3%A1%C3%B1ez-229332212/" class="social-card">
         <div class="social-icon-wrap"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3.25a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 20h-3.37v-5.86c0-1.4-.03-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V20H9.5V8.5h3.24v1.57h.05c.45-.85 1.55-1.75 3.2-1.75 3.42 0 4.05 2.25 4.05 5.18V20Z"/></svg></div>
         <b>LinkedIn</b>
-        <span>/in/hernanmendoza-dev</span>
+        <span>/in/Hernan José Mendoza Ibáñez</span>
       </a>
-      <a href="https://x.com/hernanmendoza_dev" class="social-card">
+      <a href="https://x.com/yonachox" class="social-card">
         <div class="social-icon-wrap"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.46L23.3 22h-6.8l-5.3-6.93L4.9 22H1.8l7.9-9.03L1 2h6.9l4.8 6.34L18.9 2Zm-1.2 18h1.9L6.4 4H4.4l13.3 16Z"/></svg></div>
         <b>X / Twitter</b>
-        <span>@hernanmendoza_dev</span>
+        <span>@yonachox</span>
       </a>
-      <a href="https://instagram.com/hernanmendoza.dev" class="social-card">
+      <a href="https://www.instagram.com/soynachooo/" class="social-card">
         <div class="social-icon-wrap"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c2.7 0 3 0 4.1.06 1.1.05 1.8.22 2.4.46.65.25 1.15.6 1.66 1.1.5.5.85 1 1.1 1.66.24.6.4 1.3.46 2.4.05 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1.1-.22 1.8-.46 2.4a4.5 4.5 0 0 1-1.1 1.66c-.5.5-1 .85-1.66 1.1-.6.24-1.3.4-2.4.46-1.1.05-1.4.06-4.1.06s-3 0-4.1-.06c-1.1-.05-1.8-.22-2.4-.46a4.5 4.5 0 0 1-1.66-1.1 4.5 4.5 0 0 1-1.1-1.66c-.24-.6-.4-1.3-.46-2.4C2.2 15 2.2 14.7 2.2 12s0-3 .06-4.1c.05-1.1.22-1.8.46-2.4.25-.65.6-1.15 1.1-1.66.5-.5 1-.85 1.66-1.1.6-.24 1.3-.4 2.4-.46C9 2.2 9.3 2.2 12 2.2Zm0 1.8c-2.66 0-2.97 0-4.02.06-.9.04-1.4.19-1.72.32-.43.17-.74.37-1.07.7-.32.32-.52.63-.7 1.06-.13.32-.28.82-.32 1.72C4.11 8.9 4.1 9.2 4.1 12s0 2.97.06 4.02c.04.9.19 1.4.32 1.72.17.43.37.74.7 1.07.32.32.63.52 1.06.7.32.13.82.28 1.72.32C9 19.89 9.3 19.9 12 19.9s2.97 0 4.02-.06c.9-.04 1.4-.19 1.72-.32.43-.17.74-.37 1.07-.7.32-.32.52-.63.7-1.06.13-.32.28-.82.32-1.72.05-1.05.06-1.36.06-4.02s0-2.97-.06-4.02c-.04-.9-.19-1.4-.32-1.72a2.7 2.7 0 0 0-.7-1.07 2.7 2.7 0 0 0-1.06-.7c-.32-.13-.82-.28-1.72-.32C14.97 4 14.66 4 12 4Zm0 3.2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6Zm0 1.8a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5-1.95a1.12 1.12 0 1 1-2.24 0 1.12 1.12 0 0 1 2.24 0Z"/></svg></div>
         <b>Instagram</b>
-        <span>@hernanmendoza.dev</span>
+        <span>@soynachooo</span>
       </a>
     </div>
   </section>
@@ -413,9 +312,9 @@
       <div class="quick-contacts">
         <div class="quick-chip quick-chip-static">
           <div class="qc-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></div>
-          <div class="qc-text"><b data-i18n="chat.email">Email</b><span>hernan.mendoza.dev@email.com</span></div>
+          <div class="qc-text"><b data-i18n="chat.email">Email</b><span>andromixm@gmail.com</span></div>
           <div class="qc-actions">
-            <a href="mailto:hernan.mendoza.dev@email.com" class="qc-action" aria-label="Enviar email" data-i18n-title="chat.send" title="Enviar">↗</a>
+            <a href="mailto:andromixm@gmail.com" class="qc-action" aria-label="Enviar email" data-i18n-title="chat.send" title="Enviar">↗</a>
             <button type="button" class="qc-action" id="copyEmailBtn" aria-label="Copiar email" data-i18n-title="chat.copy" title="Copiar">⧉</button>
           </div>
         </div>
@@ -423,7 +322,7 @@
           <div class="qc-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
           <div class="qc-text"><b>WhatsApp</b><span data-i18n="chat.waDesc">Respondo rápido</span></div>
           <div class="qc-actions">
-            <a href="https://wa.me/5491100000000" target="_blank" class="qc-action" aria-label="Abrir WhatsApp" data-i18n-title="chat.open" title="Abrir">↗</a>
+            <a href="https://wa.me/573113845246" target="_blank" class="qc-action" aria-label="Abrir WhatsApp" data-i18n-title="chat.open" title="Abrir">↗</a>
             <button type="button" class="qc-action" id="copyWhatsappBtn" aria-label="Copiar número de WhatsApp" data-i18n-title="chat.copy" title="Copiar">⧉</button>
           </div>
         </div>
@@ -431,7 +330,7 @@
           <div class="qc-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg></div>
           <div class="qc-text"><b data-i18n="chat.cv">Ver CV</b><span data-i18n="chat.cvDesc">Experiencia y educación</span></div>
         </a>
-        <a href="https://linkedin.com/in/hernanmendoza-dev" target="_blank" class="quick-chip">
+        <a href="https://www.linkedin.com/in/hernan-jos%C3%A9-mendoza-ib%C3%A1%C3%B1ez-229332212/" target="_blank" class="quick-chip">
           <div class="qc-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
           <div class="qc-text"><b>LinkedIn</b><span data-i18n="chat.liDesc">Conectemos</span></div>
         </a>
@@ -446,16 +345,16 @@
     <span class="copy" data-i18n="footer.copy">© 2026 Hernan Mendoza. Hecho con código y café.</span>
     <div class="footer-socials">
       <a href="https://github.com/ImNacho">GitHub</a>
-      <a href="https://linkedin.com/in/hernanmendoza-dev">LinkedIn</a>
-      <a href="https://x.com/hernanmendoza_dev">X</a>
-      <a href="https://instagram.com/hernanmendoza.dev">Instagram</a>
+      <a href="https://www.linkedin.com/in/hernan-jos%C3%A9-mendoza-ib%C3%A1%C3%B1ez-229332212/">LinkedIn</a>
+      <a href="https://x.com/yonachox">X</a>
+      <a href="https://www.instagram.com/soynachooo/">Instagram</a>
     </div>
   </div>
 </footer>
 
 <a href="#" class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</a>
 
-<script src="script.js"></script>
+<script is:inline src="/script.js"></script>
 
 </body>
 </html>
